@@ -1,6 +1,6 @@
 # Thirty milestones in early quantum readout
 
-The first eleven milestones assemble the source, apparatus and score, ending with a complete four-mode experiment. The next nineteen follow the timing law from its attainable reader through the memory converse to the geometric separation and its physical precision. The [worked bridge][bridge] gives the notation and points to John Watrous's *The Theory of Quantum Information*, Cambridge University Press, 2018.
+The first eleven milestones assemble the source, apparatus and score, ending with a complete four-mode experiment. The next nineteen trace the timing law, the memory converse, the geometric separation and the two-copy comparison. The [worked bridge][bridge] gives the notation and points to John Watrous's *The Theory of Quantum Information*, Cambridge University Press, 2018.
 
 ## Background and preliminaries
 
@@ -112,19 +112,19 @@ Regard the same addresses as points of a two-dimensional field plane or vectors 
 
 ### M27 · How can extra copies compensate for an early announcement?
 
-Choose the early block uniformly and retain independent preparations. After the question, test each copy for membership in the left block and its right partner set. Each hit permits an exact interference read. Include the probability of all misses and its fair-sign output as in M07. [Copy construction][copies]
+Choose the early block uniformly and retain independent preparations. After the question, test each copy for membership in the left block and its right partner set. Each hit permits an exact interference read. Include the probability of all misses and its fair-sign output as in M07. Then expand two copies and distinguish the empty label from the 28 pair labels at eight sites. [Copy construction][copies] · [Two-copy input representation][twocopy]
 
 ### M28 · How can state discrimination lower-bound the number of copies?
 
-Reverse every right sign in a chosen block of a reference input. Determine the overlap of the two possible source states and its K-copy power. A suitable question makes a valid reported sign discriminate between them. Explain why averaging the randomized block and reference signs respects the fixed-question scoring rule. [Discrimination reduction][copies] · [Watrous, Theorem 3.4][ch3]
+Reverse every right sign in a chosen block of a reference input. Determine the overlap of the two possible source states and its K-copy power. A suitable question makes a valid reported sign discriminate between them. Explain why averaging the randomized block and reference signs respects the fixed-question scoring rule. For two copies, relate this use of signed differences to the signed link operators and the endpoint effects. [Discrimination reduction][copies] · [Two-copy visibility][twocopy] · [Watrous §3.1][ch3]
 
 ### M29 · What could a finite experiment verify?
 
-Separate three checks. A small unrestricted causal optimization tests the timing score in M15, explicit Born probabilities test a reader's output law, and enumeration of sixteen-site questions tests the incidence counts in M26. Identify why the asymptotic converse still needs M23–M25. For a simpler one-copy source, explain how private Walsh signs reproduce the required signed moments. [Verifier][verify] · [Source ensemble][copies]
+Separate three checks. A small unrestricted causal optimization tests the timing score in M15, explicit Born probabilities test a reader's output law, and enumeration of sixteen-site questions tests the incidence counts in M26. Identify why the asymptotic converse still needs M23–M25. For two copies, distinguish a numerical search from the rational positivity and normalization checks on the reported receiver. [Verifier][verify] · [Watrous §§2.3.1–2.3.2][ch2]
 
 ### M30 · Which scientific claim survives each change in the experiment?
 
-Bring M15, M19, M22, M26 and M28 together. Given a proposed implementation, identify when its address is due, which future pairings it supports, hence what precision and coherent space it needs, and how many independent inputs it receives. These quantities distinguish the timing theorem, the exact geometric threshold, and the finite-precision separation. [Scientific account][science] · [Reproduction][verify]
+Bring M15, M19, M22, M26 and M28 together. Given a proposed implementation, identify when its address is due, which future pairings it supports, hence what precision and coherent space it needs, and how many independent inputs it receives. Use these quantities to compare the unrestricted score, the one-level separation and the finite-rank bounds. Explain why the certified two-copy receivers give upper bounds on the unknown minimum dimension. [Scientific account][science] · [Two-copy results][twocopy] · [Reproduction][verify]
 
 [bridge]: bridge.md
 [science]: ../science/README.md
@@ -132,6 +132,7 @@ Bring M15, M19, M22, M26 and M28 together. Given a proposed implementation, iden
 [precision]: ../science/precision.md
 [triples]: ../science/triple-uniform.md
 [copies]: ../science/copies-and-sources.md
+[twocopy]: ../science/two-copy-readout.md
 [verify]: ../verification/README.md
 [refs]: ../references/README.md
 [ch2]: https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf
