@@ -22,7 +22,7 @@ P_* = \frac{1+B^{-1/2}}{2},\qquad
 
 ```math
 V=\frac{1}{N}\sum_k\mathbb E_{\pi}
-\sum_{i\in S_v}\operatorname{Re}\langle\ell_{ki},T_{ki}^{\pi}r_{k,\pi(i)}\rangle .
+\sum_{i\in S_v}\mathrm{Re}\langle\ell_{ki},T_{ki}^{\pi}r_{k,\pi(i)}\rangle .
 ```
 
 Set $`A_k=\sum_{i\in S_v}\|\ell_{ki}\|^2`$ and $`C_k=\sum_j\|r_{kj}\|^2`$. The contribution inside the outer sum is bounded by
