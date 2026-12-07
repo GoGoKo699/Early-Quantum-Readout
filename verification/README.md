@@ -37,6 +37,6 @@ At each reveal step, $`X`$ is the sum of the projectors for the preceding list e
 | Minimum conditional matrix margin in the qubit example | $`0.0176`$ | $`0.0176`$ |
 | Mean Gram trace deficit for a separate four-bin encoding | $`0.65966605`$ | $`0.40000000`$ |
 
-The field example has a nonzero second-moment discrepancy even though its first moment agrees. Its positive conditional matrix margin is an observation for the chosen vectors. For the binary lists, the mean deficit $`L-\operatorname{tr}\sqrt G`$ was $`1.36430702`$, above the proved finite lower bound $`0.00627849`$. A square-root measurement on these vectors had mean success probability $`1.76525627/4`$, below the trace upper bound $`2.63569298/4`$.
+The field example has a nonzero second-moment discrepancy even though its first moment agrees. Its positive conditional matrix margin is an observation for the chosen vectors. For the binary lists, the mean deficit $`L-\mathrm{tr}\sqrt G`$ was $`1.36430702`$, above the proved finite lower bound $`0.00627849`$. A square-root measurement on these vectors had mean success probability $`1.76525627/4`$, below the trace upper bound $`2.63569298/4`$.
 
 These calculations test specified inputs, constructions and inequalities at small sizes. The general coherent-dimension results, the dependence on relative loss, and the many-copy guarantees rely on the analytic proofs.

@@ -28,7 +28,7 @@ Averaging the signed score cancels all input matrix elements except the matched 
 
 ```math
 \frac1N\,\mathbb E_\pi\sum_{i\in S}
- \operatorname{Re}\langle\ell_i,T_i^\pi r_{\pi(i)}\rangle .
+ \mathrm{Re}\langle\ell_i,T_i^\pi r_{\pi(i)}\rangle .
 ```
 
 Set $`A_a=\sum_{i\in S}\|\ell_i\|^2`$ and $`C_a=\sum_j\|r_j\|^2`$. Branches with $`A_a C_a=0`$ contribute zero. In each remaining branch choose units $`u_i,c_j`$ in the directions of $`\ell_i,r_j`$, with arbitrary units for zero columns, and define
@@ -51,7 +51,7 @@ The branch score is consequently at most $`w_a\sqrt{p_a}/\sqrt B`$, where $`w_a=
 e=1-p_a\le 2\delta-\delta^2.
 ```
 
-The decoder may know the full permutation, including the assignment of list addresses to left labels. The estimates below hold for each of its measurements. For any list, $`\sum_{i\in S}\langle c_{\pi(i)},F_i^\pi c_{\pi(i)}\rangle\le\sum_i\operatorname{tr} F_i^\pi\le D`$. In particular $`D\ge(1-\delta)^2 L\ge L/2`$.
+The decoder may know the full permutation, including the assignment of list addresses to left labels. The estimates below hold for each of its measurements. For any list, $`\sum_{i\in S}\langle c_{\pi(i)},F_i^\pi c_{\pi(i)}\rangle\le\sum_i\mathrm{tr} F_i^\pi\le D`$. In particular $`D\ge(1-\delta)^2 L\ge L/2`$.
 
 ## 2. Error forces the Gram matrix close to the identity in trace square root
 
@@ -59,18 +59,18 @@ For a fixed ordered list let $`M`$ have the $`L`$ unit columns $`c_{\pi(i)}`$ an
 
 ```math
 \sum_i p_i\le\sum_i\sqrt{p_i}
- =\operatorname{Re}\operatorname{tr}(W^*VM)
- \le\|VM\|_* =\operatorname{tr}\sqrt G .
+ =\mathrm{Re}\mathrm{tr}(W^*VM)
+ \le\|VM\|_* =\mathrm{tr}\sqrt G .
 ```
 
-It follows that $`Le\ge\mathbb E[L-\operatorname{tr}\sqrt G]`$.
+It follows that $`Le\ge\mathbb E[L-\mathrm{tr}\sqrt G]`$.
 
 ## 3. A one-vector increment
 
 Let $`X\succeq0`$, let $`c`$ be unit and write $`f(X)=X(I+X)^{-1}`$. With $`C_0=(\sqrt2-1)/(6\pi)`$,
 
 ```math
-1-\operatorname{tr}\!\left(\sqrt{X+cc^*}-\sqrt X\right)
+1-\mathrm{tr}\!\left(\sqrt{X+cc^*}-\sqrt X\right)
  \ge C_0\,c^*f(X)c.
 ```
 
@@ -111,7 +111,7 @@ The symbol $`\dagger`$ denotes the Moore–Penrose inverse in this display. For 
 ```math
 \begin{aligned}
 \mathbb E[c_j^*f(X)c_j]
-&\ge \tfrac12\operatorname{tr}(\rho f(k\rho))-\frac{k}{2(N-1)}\\
+&\ge \tfrac12\mathrm{tr}(\rho f(k\rho))-\frac{k}{2(N-1)}\\
 &=\frac k2\sum_{s=1}^D\frac{\lambda_s^2}{1+k\lambda_s}
  -\frac{k}{2(N-1)}
 \ge\frac{k}{2(D+k)}-\frac{k}{2(N-1)}.
@@ -121,7 +121,7 @@ The symbol $`\dagger`$ denotes the Moore–Penrose inverse in this display. For 
 The final inequality is Cauchy–Schwarz and $`\sum_s\lambda_s=1`$. If $`D\le N/8`$, then $`N-1\ge7D`$ and $`k<L\le2D`$, so the last bound is at least $`2k/(21D)`$. Summing the one-vector increment over $`k=0,\dots,L-1`$ telescopes. The final $`X=MM^*`$ has the same nonzero eigenvalues as $`G=M^*M`$, hence
 
 ```math
-Le\ge\mathbb E[L-\operatorname{tr}\sqrt G]
+Le\ge\mathbb E[L-\mathrm{tr}\sqrt G]
  \ge\frac{C_0 L(L-1)}{21D}.
 ```
 
@@ -143,9 +143,9 @@ The joint output probability at $`(i,b)`$ is $`[1+b x_i y_{\pi(i)}\eta/\sqrt B]/
 
 ## 6. Two affine groups with the same pair statistics
 
-Set $`q=L=2^r`$, $`N=q^2`$, $`B=q`$, and identify the addresses with $`\mathbb F_q^2`$ using a fixed binary basis. Take the early blocks to be the parallel lines of one direction. Compare the uniform groups $`\operatorname{AGL}(2,q)`$ and $`\operatorname{AGL}(2r,2)`$ on the same addresses. In either group an invertible linear map can send a prescribed nonzero difference to any other, and a translation fixes the image of the first point. Both groups therefore send every ordered pair of distinct points to the same uniform distribution.
+Set $`q=L=2^r`$, $`N=q^2`$, $`B=q`$, and identify the addresses with $`\mathbb F_q^2`$ using a fixed binary basis. Take the early blocks to be the parallel lines of one direction. Compare the uniform groups $`\mathrm{AGL}(2,q)`$ and $`\mathrm{AGL}(2r,2)`$ on the same addresses. In either group an invertible linear map can send a prescribed nonzero difference to any other, and a translation fixes the image of the first point. Both groups therefore send every ordered pair of distinct points to the same uniform distribution.
 
-For $`\operatorname{AGL}(2,q)`$ each partner set is an affine line. Use the hash reader above with a uniform nonzero field-linear functional $`H:\mathbb F_q^2\to\mathbb F_q`$ and $`d=q`$. For a line with nonzero direction $`v`$, exactly $`q-1`$ of the $`q^2-1`$ functionals satisfy $`H(v)=0`$. Each of the others is a bijection on this line, and every global bin contains exactly $`q=B`$ addresses. On this event each endpoint is a representative and has unsigned mass $`[1+q/B]/(2N)=1/N`$ after averaging over Walsh labels. Its signed mass is $`x_i y_{\pi(i)}/(N\sqrt B)`$. On the exceptional event output a uniform eligible endpoint and a fair sign. This gives, on every input, visibility
+For $`\mathrm{AGL}(2,q)`$ each partner set is an affine line. Use the hash reader above with a uniform nonzero field-linear functional $`H:\mathbb F_q^2\to\mathbb F_q`$ and $`d=q`$. For a line with nonzero direction $`v`$, exactly $`q-1`$ of the $`q^2-1`$ functionals satisfy $`H(v)=0`$. Each of the others is a bijection on this line, and every global bin contains exactly $`q=B`$ addresses. On this event each endpoint is a representative and has unsigned mass $`[1+q/B]/(2N)=1/N`$ after averaging over Walsh labels. Its signed mass is $`x_i y_{\pi(i)}/(N\sqrt B)`$. On the exceptional event output a uniform eligible endpoint and a fair sign. This gives, on every input, visibility
 
 ```math
 \frac{q}{q+1}\frac1{\sqrt B}
@@ -153,12 +153,12 @@ For $`\operatorname{AGL}(2,q)`$ each partner set is an affine line. Use the hash
 
 with $`2q`$ coherent levels. The trace bound of Section 1, which needs only uniform one-point marginals, also gives $`D\ge[q/(q+1)]^2q`$. The minimum for this family is thus $`\Theta(q)`$ at loss $`\delta=1/(q+1)`$.
 
-For $`\operatorname{AGL}(2r,2)`$ two distinct nonzero differences from a base point are linearly independent over $`\mathbb F_2`$. An invertible linear map takes any ordered independent pair to any other by extending each to a basis. A translation then sets the base point. Thus this action is uniform on ordered triples. The theorem gives $`D_{1/(q+1)}=\Theta(q^2)`$ as $`r`$ grows. Both groups have the same one- and two-address marginals while their memory requirements at this precision differ by a factor of order $`q`$.
+For $`\mathrm{AGL}(2r,2)`$ two distinct nonzero differences from a base point are linearly independent over $`\mathbb F_2`$. An invertible linear map takes any ordered independent pair to any other by extending each to a basis. A translation then sets the base point. Thus this action is uniform on ordered triples. The theorem gives $`D_{1/(q+1)}=\Theta(q^2)`$ as $`r`$ grows. Both groups have the same one- and two-address marginals while their memory requirements at this precision differ by a factor of order $`q`$.
 
 Both families require $`N+L`$ levels at zero loss. Pair uniformity makes their co-occurrence graphs complete, so the [exact memory theorem](exact-readout.md) applies.
 
 ## Boundary checks
 
 * If the $`N`$ right vectors are orthonormal, every list has $`G=I`$. The finite-population correction and the separate large-$`D`$ case allow this zero deficit.
-* The third-order hypothesis cannot in general be weakened to pair uniformity. In the field-plane example, fix one nonzero functional and let each right vector be the basis vector of its hash bin. A uniform field-affine partner line has $`G=I`$ with probability $`q/(q+1)`$. Otherwise all list members have the same vector, giving $`\operatorname{tr}\sqrt G=\sqrt q`$. The mean deficit is exactly $`(q-\sqrt q)/(q+1)`$ in dimension $`D=q`$. A lower bound of order $`L(L-1)/D`$ from pair uniformity alone would grow linearly in $`q`$.
+* The third-order hypothesis cannot in general be weakened to pair uniformity. In the field-plane example, fix one nonzero functional and let each right vector be the basis vector of its hash bin. A uniform field-affine partner line has $`G=I`$ with probability $`q/(q+1)`$. Otherwise all list members have the same vector, giving $`\mathrm{tr}\sqrt G=\sqrt q`$. The mean deficit is exactly $`(q-\sqrt q)/(q+1)`$ in dimension $`D=q`$. A lower bound of order $`L(L-1)/D`$ from pair uniformity alone would grow linearly in $`q`$.
 * For $`L=2`$, the conditional two-address calculation in Section 4 has coefficient $`k(k-1)=0`$ throughout. Pair uniformity already suffices in this special case. For $`L=1`$, the telescoping sum vanishes and the stated lower bound does not apply.
