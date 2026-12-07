@@ -118,7 +118,7 @@ The symbol $`\dagger`$ denotes the Moore–Penrose inverse in this display. For 
 \end{aligned}
 ```
 
-The final inequality is Cauchy–Schwarz and $`\sum_s\lambda_s=1`$. If $`D\le N/8`$, then $`N-1\ge7D`$ and $`k<L\le2D`$, so the last bound is at least $`2k/(21D)`$. Summing the one-vector increment over $`k=0,\dots,L-1`$ telescopes. The final $`X=MM^*`$ has the same nonzero eigenvalues as $`G=M^*M`$, hence
+The final inequality is Cauchy–Schwarz and $`\sum_s\lambda_s=1`$. If $`D\le N/8`$, then $`N-1\ge7D`$ and $`k+1\le L\le2D`$, so the last bound is at least $`2k/(21D)`$. Summing the one-vector increment over $`k=0,\dots,L-1`$ telescopes. The final $`X=MM^*`$ has the same nonzero eigenvalues as $`G=M^*M`$, hence
 
 ```math
 Le\ge\mathbb E[L-\mathrm{tr}\sqrt G]
