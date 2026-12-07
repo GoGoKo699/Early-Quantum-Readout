@@ -19,7 +19,7 @@ jobs:
       - name: Check out the proposed scientific source
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
-          ref: ${{ github.event.pull_request.base.sha }}
+          ref: e02f1df4d6b71ce85274fff304fe520fe4a4dea1
           path: science-source
           persist-credentials: false
       - name: Check out the public renderer verification tools
@@ -30,6 +30,12 @@ jobs:
           path: public-checker
           sparse-checkout: verification/hosted_math
           persist-credentials: false
+      - name: Reproduce both numerical checks
+        working-directory: science-source
+        run: |
+          python -m pip install numpy==2.2.6
+          python verification/check_readout.py
+          python verification/check_stability.py
       - name: Set up Node
         uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
         with:
@@ -40,7 +46,7 @@ jobs:
           node "$RUNNER_TEMP/math-runtime/node_modules/playwright/cli.js" install chromium
       - name: Inspect rendered research and learning pages
         env:
-          SCIENCE_REVISION: ${{ github.event.pull_request.base.sha }}
+          SCIENCE_REVISION: e02f1df4d6b71ce85274fff304fe520fe4a4dea1
         run: |
           export NODE_PATH="$RUNNER_TEMP/math-runtime/node_modules"
           node public-checker/verification/hosted_math/capture_hosted_math.cjs --root science-source --repository "$GITHUB_REPOSITORY" --revision "$SCIENCE_REVISION" --output "$RUNNER_TEMP/hosted-review"
@@ -48,7 +54,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: hosted-review-${{ github.event.pull_request.base.sha }}
+          name: hosted-review-e02f1df4d6b71ce85274fff304fe520fe4a4dea1
           path: ${{ runner.temp }}/hosted-review
           if-no-files-found: error
           retention-days: 14
