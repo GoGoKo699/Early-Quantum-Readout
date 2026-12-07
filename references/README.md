@@ -1,10 +1,10 @@
 # Related work and bibliography
 
-The late pairing comes from Hidden Matching. The timing question here concerns a single supplied state, a compulsory *public piece of the eventual answer*, a later measurement choice, and a uniform distribution of reported endpoints. The coherent dimension is charged between those events in the presence of unrestricted classical records. These assumptions determine which earlier results apply.
+The late pairing comes from Hidden Matching. The timing question here starts with a supplied state or multiple copies, a compulsory *public piece of the eventual answer*, a later measurement choice, and a uniform distribution of reported endpoints. The coherent dimension is charged between those events in the presence of unrestricted classical records. These assumptions determine which earlier results apply.
 
 ## Measurement and quantum memory
 
-1. **John Watrous.** *The Theory of Quantum Information*. Cambridge University Press (2018). Sections 2.1, 2.2.2 and 2.3 give the register, channel and measurement formalism used for every branch of the reader. Theorem 2.42 supplies projector dilation. Section 3.1, Theorem 3.4 supplies the binary state-discrimination formula used for the copy converse. The [worked bridge](../learning/bridge.md) develops the early-readout experiment from this book. [Author's edition and chapters](https://cs.uwaterloo.ca/~watrous/TQI/)
+1. **John Watrous.** *The Theory of Quantum Information*. Cambridge University Press (2018). Sections 2.1, 2.2.2 and 2.3 give the register, channel and measurement formalism used for every branch of the reader. Theorem 2.42 supplies projector dilation. Sections 2.3.1–2.3.2 also describe the positive terminal effects in the two-copy receivers. Section 3.1, Theorem 3.4 supplies the binary state-discrimination formula used for the copy converse. The [worked bridge](../learning/bridge.md) develops the early-readout experiment from this book. [Author's edition and chapters](https://cs.uwaterloo.ca/~watrous/TQI/)
 
 2. **Manuel A. Ballester, Stephanie Wehner and Andreas Winter.** “State Discrimination With Post-Measurement Information.” *IEEE Transactions on Information Theory* **54**, 4183–4198 (2008). An unknown future basis or label affects which quantum information a receiver needs to retain alongside classical records. Their discrimination framework motivates the split between early processing and the late query. In this project the early public outcome constrains the legal final endpoint, even with unlimited private memory. [Paper](https://doi.org/10.1109/TIT.2008.928276)
 
@@ -26,4 +26,5 @@ The late pairing comes from Hidden Matching. The timing question here concerns a
 
 A related repository studies how a model that has read a classical prompt can draw independent answers from a learned later query. Its encoder has access to the preparation data. The early-readout experiment fixes the supplied quantum state and lets the late query act on the part of that state retained after the first public output. [Quantum Context Reuse](https://github.com/GoGoKo699/Quantum-Context-Reuse)
 
+The [two-copy proof](../science/two-copy-readout.md) uses the sister project’s odd-multiplicity representation to obtain the 29-label description of the supplied specimens. It evaluates the later matching query after an early public endpoint bit.
 The local proofs cover the [timing and graph laws](../science/exact-readout.md), [finite precision](../science/precision.md), [triple-uniform estimates](../science/triple-uniform.md) and [copy bounds](../science/copies-and-sources.md). The comparison above identifies the sources of the main ingredients and related physical questions. It does not establish exhaustive priority.

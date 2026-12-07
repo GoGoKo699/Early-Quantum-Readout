@@ -1,6 +1,6 @@
 # Reproducing the finite checks
 
-Both scripts run locally on a CPU with Python 3.10 or later and a compatible NumPy. The results below used Python 3.12.16 and NumPy 2.3.5. From the repository root, run the following commands in your Python environment.
+The one-copy numerical scripts run locally on a CPU with Python 3.10 or later and a compatible NumPy. The numerical results below used Python 3.12.16 and NumPy 2.3.5. From the repository root, run the following commands in your Python environment.
 
 ```sh
 python -m pip install numpy
@@ -40,3 +40,23 @@ At each reveal step, $`X`$ is the sum of the projectors for the preceding list e
 The field example has a nonzero second-moment discrepancy even though its first moment agrees. Its positive conditional matrix margin is an observation for the chosen vectors. For the binary lists, the mean deficit $`L-\mathrm{tr}\sqrt G`$ was $`1.36430702`$, above the proved finite lower bound $`0.00627849`$. A square-root measurement on these vectors had mean success probability $`1.76525627/4`$, below the trace upper bound $`2.63569298/4`$.
 
 These calculations test specified inputs, constructions and inequalities at small sizes. The general coherent-dimension results, the dependence on relative loss, and the many-copy guarantees rely on the analytic proofs.
+
+## Two-copy bounds and receivers
+
+The following scripts use only the Python standard library. Run them from the repository root with assertions enabled.
+
+```sh
+python verification/verify_xor_rank_bounds.py
+python verification/verify_xor_rank10.py
+python verification/verify_affine_rank1.py
+python verification/verify_affine_rank13.py
+```
+
+| Check | Exact certificate | Result |
+| --- | --- | --- |
+| [XOR upper bounds](verify_xor_rank_bounds.py) | Diagonal domination for all one-level endpoint strategies and the square deficit for rank at most three | One-level visibility at most 0.758878125. Visibility below 0.879 through dimension three. |
+| [XOR receiver](verify_xor_rank10.py) | Positivity, completeness and orbit budgets for [16 terminal effects](xor_rank10_receiver.json) | Dimension ten, worst-case TV below 0.057817. |
+| [One-level affine comparison](verify_affine_rank1.py) | Diagonal domination for the affine family and a scalar XOR construction | Affine visibility at most 0.7226. XOR visibility at least 0.732376. |
+| [Affine receiver](verify_affine_rank13.py) | Positivity, completeness and orbit budgets for [48 terminal effects](affine_rank13_receiver.json) | Dimension thirteen, worst-case TV below 0.058723. |
+
+The [two-copy proof](../science/two-copy-readout.md) relates these positive matrices to a physical instrument with an exactly uniform endpoint. The dimension checks establish attainability for the displayed receivers and rule out dimensions through three. The threshold dimensions remain open.

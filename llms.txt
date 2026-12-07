@@ -9,8 +9,9 @@ A supplied phase state has left and right banks with private signs. An early ins
 - [Precision](science/precision.md) distinguishes relative visibility loss, the observable gap at fixed memory, and the sensitivity needed to estimate distance to the ceiling.
 - [Triple-uniform questions](science/triple-uniform.md) proves the matching memory bounds, gives the hash construction, and separates two affine families with identical pair statistics.
 - [Copies and sources](science/copies-and-sources.md) treats independent copies, private Walsh seeds and cross-bank dephasing. The compact seed statement concerns one copy.
+- [Two-copy readout](science/two-copy-readout.md) proves the unrestricted XOR and affine visibility, a one-level separation, and bounded memory thresholds with exact receiver checks.
 - [Worked tutorial](learning/bridge.md) develops a four-mode experiment with a textbook reading route. [Learning map](learning/milestones.md) lists thirty milestones.
 - [References](references/README.md) connects Hidden Matching, quantum list identification, measurement with delayed information, and quantum compression to the results.
-- [Verification](verification/README.md) gives commands and expected outcomes for the two finite checks.
+- [Verification](verification/README.md) gives commands and expected outcomes for the numerical checks and rational certificates.
 
 The strongest asymptotic example holds at a specified relative accuracy that approaches the ceiling as the array grows. At a fixed fractional loss the two examples use the same order of memory. The model begins with a supplied quantum state and makes no runtime or training advantage claim.

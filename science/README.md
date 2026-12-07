@@ -18,6 +18,7 @@ Now the reader must publicly name the first few bits of that index while the pai
 | How does a collision of two candidate addresses affect the readout? What precision would an experiment need? | [Hashing, relative loss and observable gaps](precision.md) |
 | How does near-optimal visibility force almost distinguishable states? Which conditional matrix moment needs three-address information? | [Random-list discrimination, square-root trace bound and affine separation](triple-uniform.md) |
 | How much do independent preparations help? How many random bits does a single-copy source need? | [Copy bounds, Walsh preparation and dephasing](copies-and-sources.md) |
+| How does the collective two-copy reader compare with one retained level under XOR and affine queries? | [Parity compression and exact finite certificates](two-copy-readout.md) |
 
 Matrix multiplication enters twice. The early instrument and late measurement act in order on a column of complex amplitudes. In the memory converse, the columns of a matrix are the states representing the candidate right addresses. The inner products in its Gram matrix constrain the success of every measurement that tries to distinguish those candidates. The finite checks include two question families for which the first conditional matrix moment agrees and the second differs. [Numerical verification](../verification/README.md)
 

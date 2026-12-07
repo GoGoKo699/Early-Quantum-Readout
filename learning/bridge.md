@@ -49,6 +49,14 @@ Arrange the sixteen addresses in a four-by-four affine plane over the field of f
 
 The finite count explains what an observation of pairs misses. The asymptotic proof connects uniform triples to the accuracy of discriminating among right-address states in a late list. At the precision used for the separation, the two families require different numbers of coherent levels. At a fixed fractional loss of parity bias, randomized compression uses the same order of levels in both. [Precision and hashing](../science/precision.md) · [Triple statistics and the separation](../science/triple-uniform.md) · [Finite checks](../verification/README.md)
 
+## Two copies change the interference graph
+
+Now give each bank four addresses and supply two copies of the same phase state. The equal-address terms of the two-copy expansion share one sign-independent vector. The two orders of each distinct pair share a second kind of vector, whose phase is the product of that pair's signs. One empty label and 28 pair labels therefore suffice. The signs stay private.
+
+Fix an early block and its two queried edges. The empty label couples to either edge label. This three-vertex component has one shared amplitude, so the endpoint effects must split its contribution. Apply [Watrous §§2.3.1–2.3.2][ch2] to write the positive effects for the sum and difference on each link and check that their sum uses each label's allocation once. The same calculation on the other components gives the unrestricted visibility. As in [Watrous §3.1][ch3], a signed operator organizes the bias, with the additional choice here of which endpoint to return.
+
+For a single retained level, only the early classical flag selects the endpoint and sign. Comparing all deterministic choices gives a bound for that reader. The XOR receiver with ten levels still has a quantum state when the question arrives. Its four positive late effects sum to the identity for every allowed question. The [two-copy proof](../science/two-copy-readout.md) gives both bounds and the [exact checks](../verification/README.md#two-copy-bounds-and-receivers) verify the effects.
+
 Continue with the [30 milestones](milestones.md) or go directly to [independent preparations and the source model](../science/copies-and-sources.md).
 
 [ch2]: https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf

@@ -31,17 +31,29 @@ A second example compares two ways of permuting the same square array of address
 
 Visibility is twice the sign success probability minus one. At $`D=2L`$ coherent levels, the gap in optimal visibility between the two families is of order $`1/\sqrt L`$ for sufficiently large $`L`$. All dimensions count coherent levels. A device using qubits needs the ceiling of the base-two logarithm of that dimension. [Precision and observable gaps](science/precision.md)
 
+## What changes with two supplied copies?
+
+Give the receiver two copies of the same private-sign state with four addresses per bank. After one leading bit is announced, both XOR shifts and field-affine questions have unrestricted visibility 0.8930274. With one retained level, an XOR reader attains 0.732376 and the affine upper bound is 0.7226.
+
+At joint total variation 0.06, every reader needs at least four coherent levels. Certified receivers use ten levels for XOR and thirteen for field affine. The exact minima remain open. With the entire endpoint disclosed, classical flags alone attain the unrestricted visibility $`\sqrt{31}/8`$. [Two-copy proof and constructions](science/two-copy-readout.md)
+
+The 29-label parity representation comes from [Quantum Context Reuse](https://github.com/GoGoKo699/Quantum-Context-Reuse/blob/main/science/timed-readout.md). Here it acts on two supplied specimens before the early announcement, with the same all-trial and uniform-endpoint requirements.
+
 ## Follow the experiment
 
 * Work a four-mode example from preparation to the two detector ports. [Worked example](learning/bridge.md)
 * Follow the argument from the causal order through the memory lower bound and repeated preparations. [Scientific account](science/README.md) · [Thirty learning milestones](learning/milestones.md)
 * Compare the results with Hidden Matching, quantum compression and list identification. [Related work](references/README.md)
-* Reproduce the small-instance optimization, instruments and affine-plane checks using Python and NumPy. [Verification and expected results](verification/README.md)
+* Reproduce the one-copy numerical checks and the two-copy rational certificates. [Verification and expected results](verification/README.md)
 
 ```sh
 python -m pip install numpy
 python verification/check_readout.py
 python verification/check_stability.py
+python verification/verify_xor_rank_bounds.py
+python verification/verify_xor_rank10.py
+python verification/verify_affine_rank1.py
+python verification/verify_affine_rank13.py
 ```
 
 ## Purpose and contact

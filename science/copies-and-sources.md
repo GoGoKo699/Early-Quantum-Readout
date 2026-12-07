@@ -24,6 +24,10 @@ Run any proposed reader and collect its early label $`v`$. Query it with an XOR 
 
 For $`0<\varepsilon\le1/4`$, the number of copies needed is $`\Theta(B\log(1/\varepsilon))`$. In fact the converse requires $`K\ge\log[1/(4\varepsilon(1-\varepsilon))]/[2(-\log\lambda)]`$, and the first strategy suffices when $`K\ge\log[1/(2\varepsilon)]/(-\log\lambda)`$. The exact value of $`\varepsilon_K`$ between the bounds for general $`K`$ remains open here. For $`B=1`$ one copy already gives the ideal readout.
 
+## Exact two-copy visibility at four addresses per bank
+
+With two supplied copies and one early address bit, odd-multiplicity compression yields a 29-label representation. An exact finite calculation gives unrestricted visibility 0.8930274 for XOR and field affine. A rank-sensitive converse rules out three retained levels at joint TV 0.06. Certified receivers use ten levels for XOR and thirteen for field affine. Classical flags suffice when the full endpoint is announced early. [Two-copy theorem and verification](two-copy-readout.md)
+
 ## A compact single-copy experimental ensemble
 
 Sample independent uniform $`p,q\in\mathbb F_2^n`$ and a uniform bit $`c`$. Set $`x_i=(-1)^{p\cdot i}`$ and $`y_j=(-1)^{q\cdot j+c}`$. The source can prepare $`\big(|0,p\rangle+(-1)^c|1,q\rangle\big)/\sqrt2`$ and apply Hadamards to the $`n`$ address qubits. This requires $`O(n)`$ elementary gates and $`2n+1`$ seed bits, retained privately by the source.
